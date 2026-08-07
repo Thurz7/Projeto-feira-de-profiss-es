@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>6ª Feira de Profissões 2026 | Instituto Social Nossa Senhora de Fátima</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');</style>
+  
+</head>
+<body>
+
+  <!-- CABEÇALHO / NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="brand">
+        <!-- SVG Oficial da Logo -->
+        <svg class="logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="45" stroke="#1E3A8A" stroke-width="5"/>
+          <path d="M25 55C35 40 50 20 52 15C53 25 55 35 75 45C55 43 45 50 25 55Z" stroke="#1E3A8A" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M50 58C55 50 65 30 68 20C65 35 62 48 50 58Z" stroke="#1E3A8A" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M20 70C30 68 40 62 50 58C60 55 70 52 80 50" stroke="#1E3A8A" stroke-width="4" stroke-linecap="round"/>
+          <path d="M28 72C35 70 45 70 60 72" stroke="#1E3A8A" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-text">
+          <span class="institute-name">Instituto Nossa Sra. de Fátima</span>
+          <span class="event-name">Feira de Profissões <strong class="badge-year">2026</strong></span>
+        </div>
+      </div>
+      <button id="btn-header" class="btn-primary" onclick="alternarPagina()">Inscrição Gratuita</button>
+    </div>
+  </header>
+
+  <!-- PÁGINA PRINCIPAL -->
+  <main id="pagina-home" class="page-container">
+    
+    <!-- SESSÃO HERO (Chat Interativo Acolhedor) -->
+    <section class="hero-section">
+      <div class="hero-header">
+        <span class="tag-headline">✨ O seu futuro começa aqui</span>
+        <h2>Descubra novas paixões e conecte-se com o mercado de trabalho!</h2>
+      </div>
+
+      <div class="chat-container">
+        <!-- Balão 1 -->
+        <div class="chat-bubble left">
+          <img src="hands-clapping-solid-full.svg" alt="" width="30px">
+          <div class="chat-content">
+            <p>Nossa <strong>6ª Feira de Profissões</strong> está chegando! Queremos muito ver você por aqui.</p>
+          </div>
+        </div>
+
+        <!-- Balão 2 -->
+        <div class="chat-bubble right">
+          <div class="chat-content">
+            <p>Venha conversar com profissionais, conhecer os cursos e tirar dúvidas!</p>
+            <button class="btn-secondary" onclick="alternarPagina()">Garantir minha vaga</button>
+          </div>
+          <img src="graduation-cap-solid-full.svg" alt="" width="30px">
+        </div>
+
+        <!-- Balão 3 -->
+        <div class="chat-bubble left">
+          <img src="space-awesome-brands-solid-full.svg" alt=""width="30px">
+          <div class="chat-content highlight-box">
+            <p class="highlight-title">O que você vai encontrar:</p>
+            <ul>
+              <li>• Novas áreas do conhecimento</li>
+              <li>• Orientação de carreira prática</li>
+              <li>• Networking com parceiros</li>
+            </ul>
+            <div class="frei-banner">VEM PRO <strong>FREI</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CRONOGRAMA & LOCALIZAÇÃO -->
+    <section class="card-event-info">
+      <div class="event-info-grid">
+        <div class="info-block">
+          <div class="info-icon">📅</div>
+          <div>
+            <h4>Data e Horário</h4>
+            <p><strong>19 de Setembro de 2026</strong></p>
+            <p class="sub-info">Sábado, das 09h às 16h</p>
+          </div>
+        </div>
+        <div class="divider-vertical"></div>
+        <div class="info-block">
+          <div class="info-icon">📍</div>
+          <div>
+            <h4>Local do Evento</h4>
+            <p><strong>Instituto Social Nossa Senhora de Fátima</strong></p>
+            <p class="sub-info">Av. Coronel Octaviano de Freitas Costa, 463 - Socorro, SP</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURSOS -->
+    <section class="section-block">
+      <div class="section-title">
+        <span class="icon">💡</span>
+        <h3>Conheça Nossos Cursos</h3>
+      </div>
+      
+      <div class="cards-grid">
+        <div class="course-card">
+          <div class="card-image-wrapper">
+            <img src=https://img.freepik.com/fotos-premium/ojo-humano-colorido_692702-12567.jpg?semt=ais_hybrid alt="Comunicação Visual">
+            <span class="course-tag">Design & Criação</span>
+          </div>
+          <div class="card-body">
+            <h4>Comunicação Visual</h4>
+            <p>Desenvolva criatividade, design gráfico, tratamento de imagens, edição de mídia e identidade visual de marcas.</p>
+          </div>
+        </div>
+
+        <div class="course-card">
+          <div class="card-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80" alt="Informática">
+            <span class="course-tag">Tecnologia</span>
+          </div>
+          <div class="card-body">
+            <h4>Informática & Web</h4>
+            <p>Aprenda lógica de programação, montagem/manutenção, desenvolvimento web, softwares modernos e banco de dados.</p>
+          </div>
+        </div>
+
+        <div class="course-card">
+          <div class="card-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80" alt="Administração">
+            <span class="course-tag">Gestão & Negócios</span>
+          </div>
+          <div class="card-body">
+            <h4>Administração</h4>
+            <p>Domine rotinas administrativas, gestão financeira, RH, processos organizacionais e liderança empreendedora.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTRUTURA DO LOCAL -->
+    <section class="section-block">
+      <div class="section-title">
+        <span class="icon">🏢</span>
+        <h3>Nossa Estrutura</h3>
+      </div>
+
+      <div class="structure-grid">
+        <div class="structure-card">
+          <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=500&q=80" alt="Laboratório de Informática">
+          <div class="structure-info">
+            <h4>Laboratório de Informática</h4>
+            <p>Computadores de alta performance e ambientes preparados para o aprendizado prático.</p>
+          </div>
+        </div>
+
+        <div class="structure-card">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=500&q=80" alt="Espaço Amplo">
+          <div class="structure-info">
+            <h4>Espaço Confortável</h4>
+            <p>Áreas de convivência amplas e bem organizadas para acolher você e sua família.</p>
+          </div>
+        </div>
+
+        <div class="structure-card">
+          <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=500&q=80" alt="Auditório">
+          <div class="structure-info">
+            <h4>Auditório Equipado</h4>
+            <p>Especialmente equipado com som e projeção de alta qualidade para palestras e eventos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HISTÓRIAS DE SUCESSO / EX-ALUNOS (Sessão inspirada no Figma) -->
+    <section class="section-block">
+      <div class="section-title">
+        <span class="icon">🌟</span>
+        <h3>Histórias que Inspiram</h3>
+      </div>
+      
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-user">
+            <img src="https://lh3.googleusercontent.com/a-/ALV-UjXh4YC2g5cgFy87KmKxaHk4hExfHSvzBltgA-XHzgA95TpsQEk=s75-c" alt="Ex-aluna">
+            <div>
+              <h5>Diogo Abrantes</h5>
+              <span>Ex-professor de Comunicação Visual</span>
+            </div>
+          </div>
+          <p>"A feira abriu minha mente para o mercado de design. Hoje trabalho como Designer Júnior graças à base que tive no Instituto!"</p>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-user">
+            <img src="https://lh3.googleusercontent.com/a-/ALV-UjXl1DwssTVdWLYYUf-FBh7uzMAPQSDQNNrrJmNITnV0a4zQRQ=s75-c" alt="Ex-aluno">
+            <div>
+              <h5>Bruno Oliveira</h5>
+              <span>Ex-aluno de Informática</span>
+            </div>
+          </div>
+          <p>"Participei da feira há dois anos, me inscrevi no curso de TI e hoje já atuo com suporte técnico e programação Web."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DÚVIDAS FREQUENTES (FAQ Accordion) -->
+    <section class="section-block">
+      <div class="section-title">
+        <span class="icon">❓</span>
+        <h3>Dúvidas Frequentes</h3>
+      </div>
+
+      <div class="faq-container">
+        <details class="faq-item">
+          <summary>O evento é gratuito?</summary>
+          <div class="faq-answer">
+            <p>Sim! A Feira de Profissões é 100% gratuita para toda a comunidade. Basta fazer sua inscrição online para garantir a entrada.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Preciso levar algum documento no dia?</summary>
+          <div class="faq-answer">
+            <p>Recomendamos trazer um documento de identificação com foto (RG ou CNH) para confirmar sua credencial na entrada.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Posso levar acompanhantes ou familiares?</summary>
+          <div class="faq-answer">
+            <p>Com certeza! Pais, amigos e familiares são muito bem-vindos para prestigiar o evento e conhecer o espaço.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- MAPA EMBUTIDO -->
+    <section class="section-block">
+      <div class="section-title">
+        <span class="icon">🗺️</span>
+        <h3>Como Chegar</h3>
+      </div>
+      <div class="map-container">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3654.4098906666873!2d-46.70278912375631!3d-23.661332765293226!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce503a565651cb%3A0xd64f1d6db0df30b4!2sAv.%20Cel.%20Octaviano%20de%20Freitas%20Costa%2C%20463%20-%20Veleiros%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+          width="100%" 
+          height="250" 
+          style="border:0; border-radius: 12px;" 
+          allowfullscreen="" 
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+
+    <!-- PARCEIROS -->
+    <section class="partners-section">
+      <p class="partners-title">Empresas e Instituições Parceiras</p>
+      <div class="partners-badges">
+        <span class="partner-badge">CM Comandos Lineares</span>
+        <span class="partner-badge">PWI Sistemas</span>
+        <span class="partner-badge">MWM</span>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PÁGINA DE FORMULÁRIO (INSCRIÇÃO) -->
+  <main id="pagina-cadastro" class="page-container hidden">
+    <div class="form-wrapper">
+      <button class="btn-back" onclick="alternarPagina()">← Voltar para o início</button>
+      
+      <div class="form-card">
+        <div class="form-header">
+          <h2>Inscrição para a Feira</h2>
+          <p>Preencha os dados abaixo de forma rápida e garanta sua credencial.</p>
+        </div>
+
+        <form id="formInscricao">
+          <div class="input-group">
+            <label for="nome">Nome Completo *</label>
+            <input type="text" id="nome" placeholder="Digite seu nome completo" required>
+          </div>
+
+          <div class="form-row">
+            <div class="input-group">
+              <label for="cpf">CPF *</label>
+              <input type="text" id="cpf" placeholder="000.000.000-00" maxlength="14" required>
+            </div>
+            <div class="input-group">
+              <label for="idade">Idade *</label>
+              <input type="number" id="idade" placeholder="Ex: 17" min="10" max="100" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="input-group">
+              <label for="telefone">WhatsApp / Telefone *</label>
+              <input type="text" id="telefone" placeholder="(11) 90000-0000" maxlength="15" required>
+            </div>
+            <div class="input-group">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" placeholder="seuemail@exemplo.com" required>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="escolaridade">Escolaridade *</label>
+            <select id="escolaridade" required>
+              <option value="">Selecione sua escolaridade</option>
+              <option value="Ensino Fundamental">Ensino Fundamental</option>
+              <option value="Ensino Médio Cursando">Ensino Médio Cursando</option>
+              <option value="Ensino Médio Concluído">Ensino Médio Concluído</option>
+              <option value="Ensino Superior">Ensino Superior</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="como_conheceu">Como ficou sabendo do evento? *</label>
+            <select id="como_conheceu" required>
+              <option value="">Selecione uma opção</option>
+              <option value="Redes Sociais">Redes Sociais (Instagram, Facebook)</option>
+              <option value="Amigos / Família">Amigos ou Família</option>
+              <option value="Divulgação na Escola">Divulgação na Escola</option>
+              <option value="Cartaz / Panfleto">Cartaz / Panfleto</option>
+              <option value="Outro">Outro</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="curso_interesse">Qual curso mais desperta seu interesse? *</label>
+            <select id="curso_interesse" required>
+              <option value="">Selecione o curso</option>
+              <option value="Comunicação Visual">Comunicação Visual</option>
+              <option value="Informática">Informática</option>
+              <option value="Administração">Administração</option>
+              <option value="Apenas Visitante">Apenas Visitante / Ainda não sei</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-primary btn-submit">Confirmar Inscrição 🎉</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h4>Instituto Social Nossa Senhora de Fátima</h4>
+        <p>Transformando vidas por meio da educação e capacitação profissional.</p>
+      </div>
+      <div class="footer-contact">
+        <p>📍 Av. Cel. Octaviano de Freitas Costa, 463 - Veleiros, SP</p>
+        <p>📞 WhatsApp Secretaria: (11) 96398-6252</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Feira de Profissões. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

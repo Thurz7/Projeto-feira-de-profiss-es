@@ -1,0 +1,676 @@
+/* ==========================================================================
+   1. RESET E VARIÁVEIS DE DESIGN
+   ========================================================================== */
+:root {
+  --primary-blue: #0f2c59;
+  --primary-hover: #1e3a8a;
+  --accent-orange: #d97706;
+  --accent-hover: #b45309;
+  --bg-light: #f8fafc;
+  --card-bg: #ffffff;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --border-color: #e2e8f0;
+  --radius-lg: 16px;
+  --radius-md: 10px;
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-main);
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5 {
+ font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+/* ==========================================================================
+   2. NAVBAR / CABEÇALHO
+   ========================================================================== */
+.navbar {
+  background-color: var(--card-bg);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-svg {
+  width: 42px;
+  height: 42px;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.institute-name {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.event-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary-blue);
+}
+
+.badge-year {
+  color: var(--accent-orange);
+}
+
+/* ==========================================================================
+   3. BOTÕES E COMPONENTES
+   ========================================================================== */
+.btn-primary {
+  background-color: var(--accent-orange);
+  color: white;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 14px;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background-color: var(--accent-orange);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 13px;
+  transition: background-color 0.2s;
+}
+
+.btn-secondary:hover {
+  background-color: var(--accent-hover);
+}
+
+.btn-back {
+  background: none;
+  border: none;
+  color: var(--primary-blue);
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* ==========================================================================
+   4. ESTRUTURA GERAL DA PÁGINA
+   ========================================================================== */
+.page-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+  flex: 1;
+  width: 100%;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.section-block {
+  margin-bottom: 35px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.section-title h3 {
+  color: var(--primary-blue);
+  font-size: 18px;
+}
+
+.section-title .icon {
+  font-size: 20px;
+}
+
+/* ==========================================================================
+   5. SESSÃO HERO (CHAT BALÕES)
+   ========================================================================== */
+.hero-section {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 30px 24px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  margin-bottom: 24px;
+}
+
+.hero-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.tag-headline {
+  background-color: #fef3c7;
+  color: #92400e;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.hero-header h2 {
+  color: var(--primary-blue);
+  font-size: 22px;
+}
+
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.chat-bubble {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.chat-bubble.right {
+  justify-content: flex-end;
+}
+
+.chat-avatar {
+  font-size: 20px;
+  background: #f1f5f9;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.chat-content {
+  padding: 14px 18px;
+  border-radius: 18px;
+  font-size: 14px;
+  max-width: 80%;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+}
+
+.chat-bubble.left .chat-content {
+  background-color: var(--primary-blue);
+  color: white;
+  border-bottom-left-radius: 4px;
+}
+
+.chat-bubble.right .chat-content {
+  background-color: #f1f5f9;
+  color: var(--text-main);
+  border-bottom-right-radius: 4px;
+  text-align: right;
+}
+
+.highlight-box {
+  background-color: #1e3a8a !important;
+}
+
+.highlight-title {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.highlight-box ul {
+  list-style: none;
+  font-size: 13px;
+}
+
+.highlight-box li {
+  margin-bottom: 4px;
+}
+
+.frei-banner {
+  background-color: white;
+  color: var(--primary-blue);
+  text-align: center;
+  padding: 6px;
+  border-radius: 6px;
+  margin-top: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ==========================================================================
+   6. CRONOGRAMA / CARD DE EVENTO
+   ========================================================================== */
+.card-event-info {
+  background: linear-gradient(135deg, var(--primary-blue), #1e3a8a);
+  color: white;
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  margin-bottom: 30px;
+}
+
+.event-info-grid {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+}
+
+.info-block {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.info-icon {
+  font-size: 28px;
+}
+
+.sub-info {
+  font-size: 12px;
+  color: #93c5fd;
+}
+
+.divider-vertical {
+  width: 1px;
+  height: 50px;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ==========================================================================
+   7. SEÇÃO DE CURSOS
+   ========================================================================== */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+}
+
+.course-card {
+  background: white;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-3px);
+}
+
+.card-image-wrapper {
+  position: relative;
+  height: 140px;
+}
+
+.card-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.course-tag {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(15, 44, 89, 0.85);
+  color: white;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.card-body {
+  padding: 16px;
+}
+
+.card-body h4 {
+  color: var(--primary-blue);
+  margin-bottom: 6px;
+}
+
+.card-body p {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   8. ESTRUTURA DO LOCAL
+   ========================================================================== */
+.structure-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.structure-card {
+  background: white;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  padding: 12px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.structure-card img {
+  width: 70px;
+  height: 70px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.structure-info h4 {
+  font-size: 14px;
+  color: var(--primary-blue);
+}
+
+.structure-info p {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   9. SESSÃO DE DEPOIMENTOS (EX-ALUNOS)
+   ========================================================================== */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.testimonial-card {
+  background: white;
+  border: 1px solid var(--border-color);
+  padding: 18px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.testimonial-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.testimonial-user img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonial-user h5 {
+  color: var(--primary-blue);
+  font-size: 14px;
+}
+
+.testimonial-user span {
+  font-size: 11px;
+  color: var(--text-muted);
+  display: block;
+}
+
+.testimonial-card p {
+  font-size: 12px;
+  color: var(--text-main);
+  font-style: italic;
+}
+
+/* ==========================================================================
+   10. FAQ (DÚVIDAS FREQUENTES ACCORDION)
+   ========================================================================== */
+.faq-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.faq-item {
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.faq-item:hover {
+  border-color: var(--primary-blue);
+}
+
+.faq-item summary {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--primary-blue);
+  outline: none;
+}
+
+.faq-answer {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   11. MAPA EMBUTIDO E PARCEIROS
+   ========================================================================== */
+.map-container {
+  background: white;
+  padding: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.partners-section {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.partners-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.partners-badges {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.partner-badge {
+  background: white;
+  border: 1px solid var(--border-color);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--primary-blue);
+}
+
+/* ==========================================================================
+   12. FORMULÁRIO DE INSCRIÇÃO
+   ========================================================================== */
+.form-wrapper {
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+.form-card {
+  background: white;
+  padding: 28px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-color);
+}
+
+.form-header {
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 12px;
+}
+
+.form-header h2 {
+  color: var(--primary-blue);
+  font-size: 20px;
+}
+
+.form-header p {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.input-group {
+  margin-bottom: 14px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.input-group input, .input-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  outline: none;
+  background-color: #f8fafc;
+  transition: all 0.2s;
+}
+
+.input-group input:focus, .input-group select:focus {
+  border-color: var(--primary-blue);
+  background-color: white;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+/* ==========================================================================
+   13. RODAPÉ
+   ========================================================================== */
+.footer {
+  background-color: var(--primary-blue);
+  color: white;
+  margin-top: auto;
+  padding: 30px 20px 15px;
+}
+
+.footer-container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 13px;
+}
+
+.footer-brand p, .footer-contact p {
+  color: #93c5fd;
+  margin-top: 4px;
+}
+
+.footer-bottom {
+  max-width: 900px;
+  margin: 20px auto 0;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+/* ==========================================================================
+   14. RESPONSIVIDADE (MOBILE)
+   ========================================================================== */
+@media (max-width: 600px) {
+  .event-info-grid {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .divider-vertical {
+    display: none;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  .chat-content {
+    max-width: 90%;
+  }
+}
